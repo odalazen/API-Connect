@@ -19,3 +19,6 @@ def get_user_by_id(user_id):
 
 def update_user(user_id, data):
     return user_repository.update_user(user_id, data)
+
+def delete_user(user_id):
+    return user_repository.delete_user(user_id)

@@ -42,3 +42,10 @@ def update_user(user_id, data):
             return user
 
     return None
+
+def delete_user(user_id):
+    for index, user in enumerate(users):
+        if user["id"] == user_id:
+            return users.pop(index)
+
+        return None

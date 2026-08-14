@@ -6,7 +6,7 @@ def validate_json_request():
             return jsonify({
                 "error": "Content type deve ser application/json"
             }), 415
-
+    
         try:
             request.get_json()
         except Exception:
